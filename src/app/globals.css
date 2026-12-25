@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b0a09;
+  --surface: #151311;
+  --surface-elevated: #1d1a16;
+  --paper: #e6dcc5;
+  --paper-muted: #b9ac92;
+  --accent: #b5332a;
+  --accent-hover: #cf3d33;
+  --brass: #c69c52;
+  --ink: #f2ece1;
+  --ink-muted: #a49a89;
+  --border: #2c2721;
+}
+
+@theme inline {
+  --color-noir: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-paper: var(--paper);
+  --color-paper-muted: var(--paper-muted);
+  --color-crimson: var(--accent);
+  --color-crimson-hover: var(--accent-hover);
+  --color-brass: var(--brass);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-dossier-border: var(--border);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-mono: var(--font-courier), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(181, 51, 42, 0.11), transparent 42%),
+    radial-gradient(circle at 85% 10%, rgba(198, 156, 82, 0.07), transparent 36%);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+.stamp {
+  border: 2px solid var(--accent);
+  color: #e26158;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-family: var(--font-mono);
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.dossier-card {
+  background: linear-gradient(180deg, rgba(29, 26, 22, 0.92), rgba(21, 19, 17, 0.96));
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.85);
+}
+
+.paper-note {
+  background-color: #e6dcc5;
+  color: #1c1713;
+  border: 1px solid #b5a689;
+  box-shadow: 0 12px 28px -18px rgba(0, 0, 0, 0.8);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
