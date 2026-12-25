@@ -1,0 +1,23 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Product gallery images are publicly readable.
+    match /products/{allPaths=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Digital PDF bundles and QR bonus clue files are private (server-signed URLs only).
+    match /digital/{allPaths=**} {
+      allow read, write: if false;
+    }
+
+    match /bonus/{allPaths=**} {
+      allow read, write: if false;
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

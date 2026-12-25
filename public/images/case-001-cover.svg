@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="675" viewBox="0 0 900 675" fill="none">
+  <rect width="900" height="675" fill="#12100e"/>
+  <rect x="24" y="24" width="852" height="627" fill="#1a1714" stroke="#2f2922" stroke-width="2"/>
+  <!-- Manila Folder -->
+  <path d="M120 110 H340 L370 145 H780 V565 H120 Z" fill="#d9cca9" stroke="#8f8164" stroke-width="2"/>
+  <path d="M120 145 H780 V565 H120 Z" fill="#e5d9bc" stroke="#9e9072" stroke-width="1.5"/>
+  <!-- Folder Tab Label -->
+  <text x="145" y="135" fill="#2c241b" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="2">FILE #001 // BLACKWOOD</text>
+  <!-- Paper Lines -->
+  <line x1="170" y1="220" x2="540" y2="220" stroke="#7c7058" stroke-width="2"/>
+  <line x1="170" y1="255" x2="720" y2="255" stroke="#b0a285" stroke-width="1.5"/>
+  <line x1="170" y1="285" x2="680" y2="285" stroke="#b0a285" stroke-width="1.5"/>
+  <line x1="170" y1="315" x2="610" y2="315" stroke="#b0a285" stroke-width="1.5"/>
+  <!-- Dossier Title -->
+  <text x="170" y="205" fill="#1e1915" font-family="monospace" font-size="24" font-weight="bold">THE BLACKWOOD ESTATE DOSSIER</text>
+  <text x="170" y="370" fill="#463d31" font-family="monospace" font-size="15">STATUS: UNSOLVED COLD CASE (1998)</text>
+  <text x="170" y="398" fill="#463d31" font-family="monospace" font-size="15">JURISDICTION: REGIONAL VICTORIA, AU</text>
+  <text x="170" y="426" fill="#463d31" font-family="monospace" font-size="15">EXHIBITS ENCLOSED: 18 DOCUMENTS + QR CLUES</text>
+  <!-- Red Classified Stamp -->
+  <g transform="rotate(-11 610 470)">
+    <rect x="465" y="425" width="275" height="74" rx="4" fill="none" stroke="#a62620" stroke-width="5"/>
+    <rect x="473" y="433" width="259" height="58" rx="2" fill="none" stroke="#a62620" stroke-width="1.5"/>
+    <text x="602" y="463" text-anchor="middle" fill="#a62620" font-family="monospace" font-size="22" font-weight="bold" letter-spacing="3">COLD CASE</text>
+    <text x="602" y="483" text-anchor="middle" fill="#a62620" font-family="monospace" font-size="12" letter-spacing="2">PLACEHOLDER COVER</text>
+  </g>
+  <!-- Top-right Paperclip -->
+  <path d="M715 95 v58 a14 14 0 0 1 -28 0 v-44 a8 8 0 0 1 16 0 v36" stroke="#7d7770" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <text x="450" y="622" text-anchor="middle" fill="#8b8172" font-family="monospace" font-size="13" letter-spacing="2">PLACEHOLDER IMAGE — REPLACE IN /public/images OR FIRESTORE</text>
+</svg>
